@@ -14,6 +14,7 @@ Git checkout - The git checkout command in Git is a versatile command that allow
 
 git reset - The git reset command is a powerful tool used to undo local changes to the state of a Git repository. git reset is a versatile command that can be used to undo changes at different levels of the Git repository, and it is important to understand its various forms of invocation to effectively manage the repository's state.
 
+<img width="1440" alt="reset" src="https://github.com/Bharaniraja-cyber/73772126108_Devops_Assignment_1/assets/112407557/0db0ea29-5bb6-4ff9-b6b2-d412b538f217">
 
 git stash - git stash is a built-in Git command that allows developers to temporarily save changes that are not yet ready to be committed. When a developer runs the git stash command, Git stores all the changes in a stash and resets the state of the workspace to its prior commit.
 
