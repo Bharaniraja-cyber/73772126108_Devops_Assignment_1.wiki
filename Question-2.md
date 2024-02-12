@@ -11,4 +11,4 @@ Build the project
 
 *Output
 
-![Uploading Screenshot 2024-02-12 at 9.03.29 AM.png…]()
+<img width="1440" alt="Screenshot 2024-02-12 at 9 03 29 AM" src="https://github.com/Bharaniraja-cyber/73772126108_Devops_Assignment_1/assets/112407557/cdc80952-e675-4291-bc5b-44f9edd62237">
