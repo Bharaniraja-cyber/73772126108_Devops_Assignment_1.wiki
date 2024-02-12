@@ -1,0 +1,5 @@
+Illustrate the following GIT operations using local and remote (Github) repositories with the screenshots of your demonstration. Commands
+
+1)Git clone - This command is essential for obtaining a full copy of an existing Git repository, whether it is located on a local machine or a remote server.
+
+<img width="1440" alt="Screenshot 2024-02-12 at 9 28 42 AM" src="https://github.com/Bharaniraja-cyber/73772126108_Devops_Assignment_1/assets/112407557/7cb73b7c-3cf1-4b7a-b61a-d60c6b55c5f0">
